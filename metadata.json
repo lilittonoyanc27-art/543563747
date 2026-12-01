@@ -1,0 +1,6 @@
+{
+  "name": "¿Cuánto vales realmente?",
+  "description": "Aplicación interactiva para aprender español (B1–B2–C1) con traducciones al armenio sobre el valor personal y la importancia del entorno.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

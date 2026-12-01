@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Noto Sans Armenian", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Armenian", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-cream: #FBF7F1;
+  --color-cream-deep: #F3E9DB;
+  --color-burgundy: #5C1222;
+  --color-burgundy-dark: #3E0B16;
+  --color-burgundy-soft: #7E1D31;
+  --color-orange-warm: #D45816;
+  --color-gold-warm: #C58F28;
+  --color-gold-light: #F6E6C2;
+  --color-ink: #241316;
+  --color-ink-muted: #563E42;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 16.5px;
+    line-height: 1.65;
+    letter-spacing: 0.005em;
+    background-color: #FBF7F1;
+    color: #241316;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  @media (min-width: 640px) {
+    html {
+      font-size: 17.5px;
+    }
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+
+  button, a, input, textarea {
+    outline-color: #D45816;
+  }
+}
+
+.armenian-text {
+  font-family: "Noto Sans Armenian", "Plus Jakarta Sans", system-ui, sans-serif;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbar for subtitle lists and horizontal menus */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: #F3E9DB;
+  border-radius: 999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #C9B09A;
+  border-radius: 999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #7E1D31;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
